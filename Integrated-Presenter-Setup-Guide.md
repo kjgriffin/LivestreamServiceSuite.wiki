@@ -127,28 +127,28 @@ To run a presentation in Integrated Presenter open the Presentation Menu and cli
 This should open an 'open file dialog'. Navigate to where you extracted the presentation you downloaded.
 Click a file in the presentation folder, and click Open.
 
-![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/IntegratedPresenter/instructionsimg/openpresfile.png)
+![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/IntegratedPresenter/instructionsimg/openpresfile.PNG)
 
 Integrated Presenter should now have opened a presentation. You will see the first 2 slides on the right hand of the main control panel.
 
 The slide in red is what is being fed into the switcher. In green is the next slide in the presentation.
 The top right shows the previous slide and the bottom right shows the 'after' slide. (the slide after the next slide ie 2 slides ahead)
 
-![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/IntegratedPresenter/instructionsimg/ipwithpres.png)
+![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/IntegratedPresenter/instructionsimg/ipwithpres.PNG)
 
 If you have a multiviewer connected it will now show the slides in the bottom-left camera source.
 
-![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/IntegratedPresenter/instructionsimg/multiviewerwithpres.png)
+![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/IntegratedPresenter/instructionsimg/multiviewerwithpres.PNG)
 
 Integrated Presenter will also open a new window that displays the slides. (This is what is used at church. The switcher connects to the streaming computer like a monitor, so we put this window on that monitor and press 'f' to make it full screen. 'ESC' to exit fullscreen).
 
-![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/IntegratedPresenter/instructionsimg/presdisplay.png)
+![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/IntegratedPresenter/instructionsimg/presdisplay.PNG)
 
 ## Presentation Controls
 
 Now that we have a presentation open the presentation controls will be activated.
 
-![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/IntegratedPresenter/instructionsimg/prescontrols.png)
+![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/IntegratedPresenter/instructionsimg/prescontrols.PNG)
 
 ### There are 4 main slide controls.
 
@@ -193,7 +193,7 @@ Liturgy is put on screen using something called a 'downstream key'. At a glance 
 
 To manually control the downstream keyer used for liturgy you can use the LITURGY controls on the control panel.
 
-![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/IntegratedPresenter/instructionsimg/liturgyctrl.png)
+![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/IntegratedPresenter/instructionsimg/liturgyctrl.PNG)
 
 Pressing the 'LITURGY' button will toggle the keyer state. If the keyer is on whatever the 'slideshow' camera source will be put on top of the program output.
 
