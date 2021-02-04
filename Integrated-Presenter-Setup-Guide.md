@@ -91,7 +91,7 @@ At this point you should be ready to try switching cameras and using transitions
 
 This should open a new window. This will approximate what you would see on the multiviewer output from the BMD switcher. (What is on the TV monitor at church)
 
-![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/IntegratedPresenter/instructionsimg/mockmultiviewer.png)
+![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/IntegratedPresenter/instructionsimg/mockmultiviewer.PNG)
 
 Just like at church, the program output is in the top right, and the preview is in the top left.
 Currently we have 4 cameras. The Pulpit cam (left), Center cam (left-mid), Lectern cam (right-mid), and Organ cam (right)
