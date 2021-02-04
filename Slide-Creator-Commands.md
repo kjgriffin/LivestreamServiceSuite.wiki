@@ -131,7 +131,7 @@ All the text within the {} of the #liturgy command will be split onto slides tha
     C To give you and idea of what to expect.
     }
 
-![image](./img/ExampleLiturgy1.png)
+![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/SlideCreator/img/ExampleLiturgy1.png)
 
 
 # Break
@@ -180,7 +180,7 @@ Example:
     $ Second longer line of text here that will be wrapped eventually as it is long enough that it needs 2 lines.
     }
 
-![image](./img/ExampleTLVerse1.png)
+![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/SlideCreator/img/ExampleTLVerse1.png)
 
 Example:
 
@@ -189,7 +189,7 @@ Example:
     C Line 2 here.
     }
 
-![image](./img/ExampleTLVerse2.png)
+![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/SlideCreator/img/ExampleTLVerse2.png)
 
 # Video
 
@@ -285,7 +285,7 @@ Renders the image with uniform scaling up/down so that the limiting dimension is
 
     #reading("First Reading", "Somewhere 3:5-18")
 
-![image](./img/ExampleReading1.png)
+![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/SlideCreator/img/ExampleReading1.png)
 
 
 # Sermon
@@ -309,7 +309,7 @@ Renders the image with uniform scaling up/down so that the limiting dimension is
 
     #sermon("'An Insightful Sermon'", "Based Upon Somewhere 2:4-14", "The Rev. Preacher")
 
-![image](./img/ExampleSermon1.png)
+![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/SlideCreator/img/ExampleSermon1.png)
 
 # Anthem Title
 
@@ -332,7 +332,7 @@ Renders the image with uniform scaling up/down so that the limiting dimension is
 
     #anthemtitle("Anthem Name", "Main Musician", "Accompanied by (instrument)" "by a Composer")
 
-![image](./img/ExampleAnthemTitle1.png)
+![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/SlideCreator/img/ExampleAnthemTitle1.png)
 
 # Two Line Title
 
@@ -355,11 +355,11 @@ Renders the image with uniform scaling up/down so that the limiting dimension is
 
     #2title("THE MAIN LINE", "Secondary Text line", "vertical")
 
-![image](./img/Example2TitleVertical.png)
+![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/SlideCreator/img/Example2TitleVertical.png)
 
     #2title("THE MAIN LINE", "Secondary Text line", "horizontal")
 
-![image](./img/Example2TitleHorizontal.png)
+![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/SlideCreator/img/Example2TitleHorizontal.png)
 
 # Text Hymn
 
@@ -397,7 +397,7 @@ Each verse is rendered on a sperate slide.
     } 
     }
 
-![image](./img/ExampleTextHymn1.png)
+![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/SlideCreator/img/ExampleTextHymn1.png)
 
 
 # Verse
@@ -425,7 +425,7 @@ Prefab slide.
 ## Render Behaviour
 Inserts the prebuilt slide for the lords prayer.
 
-![image](./img/ExampleLordsPrayer.png)
+![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/SlideCreator/img/ExampleLordsPrayer.png)
 
 # Apostles Creed
 Prefab slide.
@@ -434,9 +434,9 @@ Prefab slide.
 ## Render Behaviour
 Inserts the 3 prebuilt slide for the lords prayer.
 
-![image](./img/ExampleApostlesCreed1.png)
-![image](./img/ExampleApostlesCreed2.png)
-![image](./img/ExampleApostlesCreed3.png)
+![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/SlideCreator/img/ExampleApostlesCreed1.png)
+![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/SlideCreator/img/ExampleApostlesCreed2.png)
+![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/SlideCreator/img/ExampleApostlesCreed3.png)
 
 # Nicene Creed
 ## Use:
@@ -444,11 +444,11 @@ Inserts the 3 prebuilt slide for the lords prayer.
 Prefab slide.
 ## Render Behaviour
 Inserts the 5 prebuilt slide for the lords prayer.
-![image](./img/ExampleNiceneCreed1.png)
-![image](./img/ExampleNiceneCreed2.png)
-![image](./img/ExampleNiceneCreed3.png)
-![image](./img/ExampleNiceneCreed4.png)
-![image](./img/ExampleNiceneCreed5.png)
+![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/SlideCreator/img/ExampleNiceneCreed1.png)
+![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/SlideCreator/img/ExampleNiceneCreed2.png)
+![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/SlideCreator/img/ExampleNiceneCreed3.png)
+![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/SlideCreator/img/ExampleNiceneCreed4.png)
+![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/SlideCreator/img/ExampleNiceneCreed5.png)
 
 # Copyright
 ## Use:
@@ -456,7 +456,7 @@ Inserts the 5 prebuilt slide for the lords prayer.
 Prefab slide.
 ## Render Behaviour
 Inserts the prebuilt slide for the lords prayer.
-![image](./img/ExampleCopyright.png)
+![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/SlideCreator/img/ExampleCopyright.png)
 
 # View Services
 ## Use:
@@ -464,7 +464,7 @@ Inserts the prebuilt slide for the lords prayer.
 Prefab slide.
 ## Render Behaviour
 Inserts the prebuilt slide for the lords prayer.
-![image](./img/ExampleViewServices.png)
+![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/SlideCreator/img/ExampleViewServices.png)
 
 # View Series
 ## Use:
@@ -472,7 +472,7 @@ Inserts the prebuilt slide for the lords prayer.
 Prefab slide.
 ## Render Behaviour
 Inserts the prebuilt slide for the lords prayer.
-![image](./img/ExampleViewSeries.png)
+![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/SlideCreator/img/ExampleViewSeries.png)
 
 # Resource
 
