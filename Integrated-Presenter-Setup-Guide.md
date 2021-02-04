@@ -42,7 +42,7 @@ Nominally Integrated Presenter is designed to control the BMD Switcher. Since mo
 
 When you run Integrated Presenter you should see the main control panel.
 
-![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/IntegratedPresenter/instructionsimg/IntegratedPresenter1.png)
+![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/IntegratedPresenter/instructionsimg/IntegratedPresenter1.PNG)
 
 On the left half of the screen are the default controls.
 
