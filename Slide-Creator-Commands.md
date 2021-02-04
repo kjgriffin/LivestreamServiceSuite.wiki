@@ -1,6 +1,6 @@
 # Slide Creator Command Reference
 
-[Download as pdf](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/SlideCreator/Commands.pdf)
+[Download as PDF](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/SlideCreator/Commands.pdf)
 
 Below are the following recognized commands:
 
