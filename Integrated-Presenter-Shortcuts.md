@@ -1,5 +1,7 @@
 # Integrated Presenter Shortcuts & QuickStart
 
+[Download as PDF](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/IntegratedPresenter/shortcuts/ShortCuts.pdf)
+
 Shortcuts can be viewed via the **Help menu**, or with the **hotkey S**
 
 ## Main Window
