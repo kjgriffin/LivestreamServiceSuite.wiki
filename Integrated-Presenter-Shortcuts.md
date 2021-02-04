@@ -11,7 +11,7 @@ Shortcuts can be viewed via the **Help menu**, or with the **hotkey S**
     - F1, F2, F3, F4 will control audio player (play, pause, stop, restart)
 
 ### View Advanced Control Groups
-![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/IntegratedPresenter/shortcuts/ViewMenu.PNG)
+![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/IntegratedPresenter/shortcuts/ViewMenu.png)
 
 ### Main Window Controls
 ![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/IntegratedPresenter/shortcuts/Master_1.6.1.PNG)
