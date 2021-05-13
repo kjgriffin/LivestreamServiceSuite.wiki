@@ -37,7 +37,7 @@ Below are the following recognized commands:
 - [viewseries](#view-series)
 
 - [Resource](#resource)
-- [Common Scripts](#common-scripts
+- [Common Scripts](#common-scripts)
 - [Script](#script)
 
 - [Automation Commands](#automation-commands)
