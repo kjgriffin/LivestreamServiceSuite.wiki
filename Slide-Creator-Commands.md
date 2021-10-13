@@ -80,6 +80,11 @@ Use: 'red,green,blue'
 
     #set("litbackgroundcol", "255, 0, 0")
 
+## Variable: 'global.rendermode.alpha'
+Use: 'premultiplied'
+
+    #set("global.rendermode.alpha", "premultiplied")
+
 # Liturgy
 
 Used to apply liturgy layout rules to text.
