@@ -390,7 +390,7 @@ Renders the image with uniform scaling up/down so that the limiting dimension is
 
 ## Render Behaviour
 
-    #anthemtitle("Anthem Name", "Main Musician", "Accompanied by (instrument)" "by a Composer")
+    #anthemtitle("Anthem Name", "Main Musician", "Accompanied by (instrument)", "by a Composer")
 
 ![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/SlideCreator/img/ExampleAnthemTitle1.png)
 
