@@ -312,7 +312,7 @@ Meant for rendering Hymns. The rendering process will be applied in the followin
 # Liturgy Image
 
 ## Use:
-    #litiamge(<assetname>)
+    #litimage(<assetname>)
 
 ### assetname \<string>
 - Refers to an asset name from the project assets.
@@ -497,7 +497,7 @@ Prefab slide.
     #lordsprayer
 
 ## Render Behaviour
-Inserts the prebuilt slide for the lords prayer.
+Inserts the prebuilt slide for the Lord's Prayer.
 
 ![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/SlideCreator/img/ExampleLordsPrayer.png)
 
@@ -506,7 +506,7 @@ Prefab slide.
 ## Use:
     #apostlescreed
 ## Render Behaviour
-Inserts the 3 prebuilt slide for the lords prayer.
+Inserts the 3 prebuilt slide for the Apostles' Creed.
 
 ![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/SlideCreator/img/ExampleApostlesCreed1.png)
 ![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/SlideCreator/img/ExampleApostlesCreed2.png)
@@ -517,7 +517,7 @@ Inserts the 3 prebuilt slide for the lords prayer.
     #nicenecreed
 Prefab slide.
 ## Render Behaviour
-Inserts the 5 prebuilt slide for the lords prayer.
+Inserts the 5 prebuilt slide for the Nicene Creed.
 ![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/SlideCreator/img/ExampleNiceneCreed1.png)
 ![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/SlideCreator/img/ExampleNiceneCreed2.png)
 ![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/SlideCreator/img/ExampleNiceneCreed3.png)
@@ -529,7 +529,7 @@ Inserts the 5 prebuilt slide for the lords prayer.
     #copyright
 Prefab slide.
 ## Render Behaviour
-Inserts the prebuilt slide for the lords prayer.
+Inserts the prebuilt slide for the copyright notice.
 ![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/SlideCreator/img/ExampleCopyright.png)
 
 # View Services
@@ -537,7 +537,7 @@ Inserts the prebuilt slide for the lords prayer.
     #viewservices
 Prefab slide.
 ## Render Behaviour
-Inserts the prebuilt slide for the lords prayer.
+Inserts the prebuilt slide for the service information.
 ![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/SlideCreator/img/ExampleViewServices.png)
 
 # View Series
@@ -545,7 +545,7 @@ Inserts the prebuilt slide for the lords prayer.
     #viewseries
 Prefab slide.
 ## Render Behaviour
-Inserts the prebuilt slide for the lords prayer.
+Inserts the prebuilt slide for the series information.
 ![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/SlideCreator/img/ExampleViewSeries.png)
 
 # Resource
