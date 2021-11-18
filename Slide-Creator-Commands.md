@@ -30,7 +30,7 @@ Below are the following recognized commands:
 
 
 - [apostlescreed](#apostles-creed)
-- [nicenecreed,](#nicene-creed)
+- [nicenecreed](#nicene-creed)
 - [lordsprayer](#lords-prayer)
 - [copyright](#copyright)
 - [viewservices](#view-services)
@@ -506,7 +506,7 @@ Prefab slide.
 ## Use:
     #apostlescreed
 ## Render Behaviour
-Inserts the 3 prebuilt slide for the Apostles' Creed.
+Inserts the 3 prebuilt slides for the Apostles' Creed.
 
 ![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/SlideCreator/img/ExampleApostlesCreed1.png)
 ![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/SlideCreator/img/ExampleApostlesCreed2.png)
@@ -517,7 +517,7 @@ Inserts the 3 prebuilt slide for the Apostles' Creed.
     #nicenecreed
 Prefab slide.
 ## Render Behaviour
-Inserts the 5 prebuilt slide for the Nicene Creed.
+Inserts the 5 prebuilt slides for the Nicene Creed.
 ![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/SlideCreator/img/ExampleNiceneCreed1.png)
 ![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/SlideCreator/img/ExampleNiceneCreed2.png)
 ![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/SlideCreator/img/ExampleNiceneCreed3.png)
