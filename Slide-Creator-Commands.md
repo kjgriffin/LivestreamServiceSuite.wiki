@@ -17,8 +17,7 @@ Below are the following recognized commands:
 - [fitimage](#fit-image)
 - [autofitimage](#auto-fit-image)
 - [litimage](#liturgy-image)
-
-
+- [stitchedimage](#stitched-image)
 
 - [reading](#reading)
 - [sermon](#sermon)
@@ -327,6 +326,47 @@ Renders the image with uniform scaling up/down so that the limiting dimension is
 
 ![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/SlideCreator/img/ExampleLiturgyImage.png)
 
+
+# Stitched Image
+
+## Use:
+    #stitchedimage(<type>, <title>, <reference>, <copyrightinfo>){
+    asset1;
+    asset2;
+    asset3;
+    etc...
+    }
+
+## Params:
+
+### type \<string>
+- Type of item, e.g. Hymn
+
+### title \<string>
+- Title of the item, e.g. From All That Dwell Below the Skies
+
+### reference \<string>
+- Source of the hymn, e.g. LSB 816
+
+### copyrightinfo \<string>
+- Copyright information, e.g. Tune and text: Public domain
+
+## Render Behaviour
+
+The list of assets (e.g. hymn music and lyric images) will be rendered into as many slides as necessary to display
+the hymn verses and chorus/refrain with music inline.  The hymn title, source, and copyright information will be displayed on the first slide.
+
+Example:
+    
+    #stitchedimage("Hymn", "From All That Dwell Below the Skies", "LSB 816", "Tune and text: Public domain") {
+    Hymn_816 From All That Dwell Below the Skies_0_0;
+    Hymn_816 From All That Dwell Below the Skies_1_1;
+    Hymn_816 From All That Dwell Below the Skies_2_2;
+    Hymn_816 From All That Dwell Below the Skies_3_3;
+    }   
+
+**TODO**: Add example slides
+
 # Reading
 
 ## Use:
@@ -336,7 +376,7 @@ Renders the image with uniform scaling up/down so that the limiting dimension is
 ## Params:
 
 ### name \<string>
-- name to call the reading. (eg. First Reading, Gospel)
+- name to call the reading. (e.g. First Reading, Gospel)
 
 ### reference \<string>
 - verse reading is from
