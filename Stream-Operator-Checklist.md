@@ -33,13 +33,13 @@
     * Open the slide presentation for the upcoming event.  Bible study may have its own slides, or its slides may be at the beginning of the worship service slides.
     * Drag the key and slides windows to their corresponding tiles on the multiviewer.  Use the 'f' key to full-size them within their tiles.
 
-10. After OBS and Integrated Presenter are running, check to make sure the video image from the program output displays in the OBS window.  If it does not, or if an error dialog displays when starting OBS, the streaming computer will probably need to be re-booted to resolve the issue.  Do this check well before the livestream is supposed to start.
+10. After OBS and Integrated Presenter are running, check to make sure the video image from the program output displays in the OBS window.  Move a camera or perform a transition to ensure OBS is processing video and not stuck on the last received frame.  If there are any problems, or if an error dialog displays when starting OBS, the streaming computer will probably need to be re-booted to resolve the issue.  Do this check well before the livestream is supposed to start.
 
-11. Have the sound operator send some sound to the livestream mix to make sure audio input from the sound system is making it to OBS.  Check that the audio input in OBS has a 6.0 dB boost.
+11. Have the sound operator send some sound to the livestream mix to make sure audio input from the sound system is making it to OBS.  Check that the audio input in OBS has a 12.0 dB boost (this is visible above the VU meter for the SQ6 ASIO device).
 
 ## Bible Study Preparation
 
-1. In Integrated Presenter, open the Aux Output and Advanced PIP Location views.
+1. In Integrated Presenter, open the Aux Output, Advanced PIP Control, and Advanced PIP Location views.
 
 2. Set the background source to Slide.  Set the fill source to the lectern camera.
 
@@ -47,11 +47,11 @@
 
 4. In YouTube Studio > Content > Live Upcoming Event, locate the upcoming live event for Bible Study.  Click the "View Live in Control Room" icon which looks like this: `((o))`
 
-    **N.B.:** Use all the default settings in YouTube studio.  The stream key, etc., are already set to match OBS' output.
+    **N.B.:** Use all the default settings in YouTube Studio.  The stream key, etc., are already set to match OBS' output.
 
     **N.B:** Do NOT click "Go Live" yet. We have only one chance to start and end the event.  Therefore, go live only after completing setup, just a few minutes before the event.  Also, don't end an event until it has completed.  Once ended, an event cannot be restarted.
 
-5. Start streaming and recording several minutes before the point of going live.   Make sure the video display is showing in the YouTube studio preview (about 30 seconds after clicking "start streaming" in OBS).    If no sound is being sent to the livestream mix prior to the prelude (normally the case), then YouTube Studio may display a warning about the audio bitrate being too low - this is OK.  Don't worry about extra footage at the start of the recording; video recordings are trimmed in an editor before being uploaded or distributed.
+5. Start streaming and recording several minutes before the point of going live.   Make sure the video display is showing in the YouTube Studio preview (about 30 seconds after clicking "start streaming" in OBS).    If no sound is being sent to the livestream mix prior to the prelude (normally the case), then YouTube Studio may display a warning about the audio bitrate being too low - this is OK.  Don't worry about extra footage at the start of the recording; video recordings are trimmed in an editor before being uploaded or distributed.
 
 6. A few minutes before Bible Study begins, the organist/pianist will start playing a prelude.  At this point, give the thumbs-up to pastor, and click "Go Live".
 
@@ -99,13 +99,15 @@
 
 4. Copy the audio files to `OneDrive\Holy Cross Lutheran Church\Livestream-Audio-Recordings`
 
-5. Close Integrated Presenter, OBS, and Chrome, and lock the streaming computer.
+5. Run the Python script **TBD**.py to process the chat transcript.  **TODO**: determine where to send the script output.
 
-6. Initiate sequenced power down of the A/V equipment using the switch in the balcony.
+6. Close Integrated Presenter, OBS, and Chrome, and lock the streaming computer.
 
-7. Unplug the organ camera and turn off the spot light.
+7. Initiate sequenced power down of the A/V equipment using the switch in the balcony.
 
-8. Unplug the pulpit and lectern cameras.
+8. Unplug the organ camera and turn off the spot light.
+
+9. Unplug the pulpit and lectern cameras.
 
 ## Streaming Computer Maintenance
 
