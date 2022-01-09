@@ -1,0 +1,38 @@
+A guide to identifying and resolving issues encountered while streaming.
+
+## Contents
+
+1. [Metallic Buzzing Distorting Stream Audio](#Metallic-Buzzing-Distorting-Stream-Audio)
+2. [Insufficient Uplink Bitrate to Maintain the Stream](#Insufficient-Uplink-Bitrate-to-Maintain-the-Stream)
+
+## Metallic Buzzing Distorting Stream Audio
+
+### Issue
+
+The livestream audio suffers from a pulsed metallic buzzing.  This artifact is introduced on the streaming computer, so the soundboard operator won't hear it on the monitor headphones, but viewers at home may report it in the chat.  It can be confirmed by taking a device (e.g. your smartphone), plugging in a headset, and tuning into the ongoing stream on YouTube.  The artifact is discernable in [this example](https://www.youtube.com/watch?v=aLYD5viQLgk&t=620s).
+
+### Solution
+
+This issue is rare, but when it occurs, the streaming computer must be rebooted.  If possible, address the issue at a suitable time, e.g. during a hymn:
+
+1. Acknowledge reports of the issue by posting in the live chat.  Inform the remote worshippers that the stream will be interrupted briefly while the issue is addressed.  **DO NOT** end the live event.
+
+2. In OBS, stop streaming, stop recording.  Disconnect Integrated Presenter from switcher.  Close Integrated Presenter, OBS, and Chrome.  Reboot the PC.  **N.B.** If given the choice between _Restart_ and _Restart and Install Updates_, select **_Restart_**.
+
+3. As soon as the PC has rebooted, log in, launch Chrome/YouTube Studio, OBS, and Integrated Presenter.  Connect to switcher, open the slide deck, and find the slide matching the current point in the worship service or Bible study, whichever is ongoing at the time. The 't' key will take any automation actions (camera shots, graphics) associated with that slide.
+
+4. Once the program output is as you expect it to be, start recording and start streaming in OBS.  Watch the status indicator in YouTube Studio.  Within 30 seconds, it should have buffered enough data to resume distributing the stream, and the status light should return to green/excellent.
+
+5. Post in live chat: apologize for the interruption and state that the audio should be fixed and the stream resumed.  Look for confirmation from viewers that all is well.
+
+6. After service, make a note in the operator's log book as to when the issue happened.  When collecting the recordings, get both segments.  Put a note (e.g. txt file) in the livestream recordings and livestream audio recordings folders indicating the recordings are segmented between two files.  The post-processing operator can combine the segments later in an editor.
+
+## Insufficient Uplink Bitrate to Maintain the Stream
+
+### Issue
+
+Due to congestion somewhere between the computer and YouTube (e.g. Wi-Fi network, within an ISP), OBS cannot send the ~10Mb/s required to maintain the 1080p stream.
+
+### Solution
+
+**TODO**: Document how to reduce the bitrate in OBS, e.g. drop to 720p or 540p.
