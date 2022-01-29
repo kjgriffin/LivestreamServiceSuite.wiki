@@ -41,7 +41,13 @@
 
 1. In Integrated Presenter, open the Aux Output, Advanced PIP Control, and Advanced PIP Location views.
 
-2. Set the background source to Slide.  Set the fill source to the lectern camera.
+2. We're experimenting with a new Bible study layout.
+    * Set the background source to Slide.  Set the fill source to the lectern camera.
+    * Set the PIP to 70% scale, align it center-left, and snap it into place.
+    * Preset the lectern camera, turn on USK, and set liturgy to Tie.
+    * Transition - to background, set PIP Fill Source to PROJ.
+
+3. Take the slides out of Drive mode - set to None.  Advance to the Bible study title slide.
 
 3. Wait until pastor has logged into the tablet before using the "On Air" key to show tablet's output.
 
@@ -53,13 +59,16 @@
 
 5. Start streaming and recording several minutes before the point of going live.   Make sure the video display is showing in the YouTube Studio preview (about 30 seconds after clicking "start streaming" in OBS).    If no sound is being sent to the livestream mix prior to the prelude (normally the case), then YouTube Studio may display a warning about the audio bitrate being too low - this is OK.  Don't worry about extra footage at the start of the recording; video recordings are trimmed in an editor before being uploaded or distributed.
 
-6. A few minutes before Bible Study begins, the organist/pianist will start playing a prelude.  At this point, give the thumbs-up to pastor, and click "Go Live".
+6. A few minutes before Bible Study begins, the organist/pianist will start playing a prelude.  At this point:
+    * Unlock the Program row and hot swap the organ camera to the program output.
+
+7. Give the thumbs-up to pastor, and click "Go Live".
+    * When the prelude is finished, use the Auto transition to put pastor (lectern camera) + layout + tablet output to program.
+    * Remember to put the slides back into drive mode before Bible study finishes.
 
 ## During Bible Study
 
-* In general, the slides are constructed so that Pastor's PIP can reside in the bottom right corner without obscuring the slide content.  However, if needed, shift the PIP using the Advanced PIP Location control.
-
-* Don't worry about cutting or dissolving between different cameras during Bible Study - it's ok if the time on shot counter turns red.  The focus is typically on the slides.
+* Alternate between lectern + slides + layout and the center camera every few minutes at appropriate breaks in the content.
 
 * If you need to remove the signal going to the Aux output (which feeds the projector), hold 'z' (set aux output source) and press 'b'.
 
@@ -99,7 +108,11 @@
 
 4. Copy the audio files to `OneDrive\Holy Cross Lutheran Church\Livestream-Audio-Recordings`
 
-5. Run the Python script **TBD**.py to process the chat transcript.  **TODO**: determine where to send the script output.
+5. Collect the chat logs from Bible Study and Service.  
+    * Launch Ubuntu
+    * Navigate to `./local/bin`
+    * Go to YouTube, to the Holy Cross channel.  Get the links to the Bible Study and Service.  Note: it takes perhaps 5 minutes after a stream is completed before the chat is prepared.
+    * Invoke `./chat_downloader <video_link>` **TODO**: Add the file format arguments.
 
 6. Close Integrated Presenter, OBS, and Chrome, and lock the streaming computer.
 
