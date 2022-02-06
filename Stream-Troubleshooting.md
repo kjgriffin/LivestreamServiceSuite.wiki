@@ -23,7 +23,9 @@ This issue is rare, but when it occurs, the streaming computer must be rebooted.
 
 4. Once the program output is as you expect it to be, start recording and start streaming in OBS.  Watch the status indicator in YouTube Studio.  Within 30 seconds, it should have buffered enough data to resume distributing the stream, and the status light should return to green/excellent.
 
-5. Post in live chat: apologize for the interruption and state that the audio should be fixed and the stream resumed.  Look for confirmation from viewers that all is well.
+5. Post in live chat: apologize for the interruption and state that the audio should be fixed and the stream resumed.  Look for confirmation from viewers that all is well.  If you have a device (e.g. smartphone) + headset handy, tune into the stream and listen to confirm the audio is clean.
+
+    **Note**: Rarely, one reboot doesn't solve the audio problem and a second reboot is required.
 
 6. After service, make a note in the operator's log book as to when the issue happened.  When collecting the recordings, get both segments.  Put a note (e.g. txt file) in the livestream recordings and livestream audio recordings folders indicating the recordings are segmented between two files.  The post-processing operator can combine the segments later in an editor.
 
