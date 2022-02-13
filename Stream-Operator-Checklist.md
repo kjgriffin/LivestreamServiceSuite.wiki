@@ -41,11 +41,12 @@
 
 1. In Integrated Presenter, open the Aux Output, Advanced PIP Control, and Advanced PIP Location views.
 
-2. We're experimenting with a new Bible study layout.
-    * The background source defaults to the Integrated Presenter slide deck.  Set the fill source to the lectern camera.
-    * Set the PIP to 70% scale, align it center-left, and snap it into place.
-    * Preset the lectern camera, turn on USK, and set liturgy to Tie.
-    * In the Transition area, set background (BKGD) on, set PIP Fill Source to PROJ.
+2. There's a new Bible study layout that optimizes space and allows the PIP to be stationary throughout:
+    * Set BKGD to the lectern camera.  The camera operator will position pastor in the bottom right of the shot.
+    * Set the PIP Fill Source to PROJ, i.e. Pastor's PowerPoint.
+    * Set the PIP to 70% scale, align it center-left (4 key on the number pad), and snap it into place.
+    * USK1 will layer the PIP on top of the camera feed.
+    * Slide Creater will have produced a slide with the class title and date. Set Liturgy to Tie.  DSK1 will put this slide on the top layer. 
 
 3. Take the slides out of Drive mode - set to None.  Advance to the Bible study title slide.
 
@@ -64,6 +65,7 @@
 
 8. About 5 minutes before Bible Study begins, the organist/pianist will start playing a prelude.  At this point:
     * Unlock the Program row and hot swap the organ camera to the program output.
+    * Advance to the Bible study layout slide.
     * When the prelude is finished, use the Auto transition to put pastor (lectern camera) + layout + tablet output to program.
     * Remember to put the slides back into drive mode before Bible study finishes.
 
