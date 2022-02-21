@@ -1,3 +1,30 @@
+# Slide Creation Steps
+
+**N.B.** Ensure display settings > Scaling is set to 100% on all monitors connected to your system.  If any monitor has a different value,
+the liturgy slides will render the wrong size and the text will be incorrectly spaced.
+
+1. Log in to Lutheran Service Builder.  Make a copy of the service to avoid altering the original.  Add your initials to the beginning of the copy.
+
+2. Click on the copy.  Click the link for _Prepare Bulletin_.
+
+3. On the bulletin, use Save As.  Put the saved webpage (.html file) + associated file folder in Service Prep OneDrive folder.
+
+4. Open Slide Creater - import the HTML file.
+
+5. Click Render, check for warnings, errors, required manual interventions.
+
+6. Add the required assets: title slide, bells audio file.
+
+7. Make the required manual interventions: prelude, anthem, sermon, postlude.  Refer to the command reference below in this page.
+Change any part of the lines containing `MANUAL UPDATE` - the color will change from grey and it will be ignored in future rendering.
+
+8. There may be differences between the 8:30 service which is typically not streamed, and the 11:00 service which is streamed.  
+If streaming only the 11:00 service, you may remove anything that appears only for 8:30.  For example, it's common to have an Alleluia and Verse at 8:30, and an anthem at 11:00, so you could remove the Alleluia and Verse.
+
+9. Render again, ensure there are no errors or manual interventions required.
+
+10. Export the slides, and upload them to the livestream slides OneDrive folder.
+
 # Slide Creator Command Reference
 
 [Download as PDF](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/SlideCreator/Commands.pdf)
