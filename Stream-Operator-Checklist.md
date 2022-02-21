@@ -61,7 +61,7 @@
 6. Start streaming and recording 10 minutes before the Bible study start time.   Make sure the video display is showing in the YouTube Studio preview (about 30 seconds after clicking "start streaming" in OBS).    If no sound is being sent to the livestream mix prior to the prelude (normally the case), then YouTube Studio may display a warning about the audio bitrate being too low - this is OK.  Don't worry about extra footage at the start of the recording; video recordings are trimmed in an editor before being uploaded or distributed.
 
 7. Go Live in YouTube Studio.
-    * The sound operator will have muted the house sound at this point, so from 10 minutes before to 5 minutes before, the stream will show the title slide and silence.  Note: during the silent period, OBS may reduce the audio bitrate which may cause YouTube Studio to pop up a suggestion to increase the audio bitrate. No action is needed; this will go away when the prelude starts and the house sound is turned up.
+    * The sound operator will have muted the house sound at this point, so from 10 minutes before to 5 minutes before, the stream will show the title slide and silence.  **Note**: during the silent period, OBS may reduce the audio bitrate which may cause YouTube Studio to pop up a suggestion to increase the audio bitrate. No action is needed; this will go away when the prelude starts and the house sound is turned up.
 
 8. About 5 minutes before Bible Study begins, the organist/pianist will start playing a prelude.  At this point:
     * Unlock the Program row and hot swap the organ camera to the program output.
