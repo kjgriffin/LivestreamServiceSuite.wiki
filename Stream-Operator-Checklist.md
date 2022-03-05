@@ -62,12 +62,14 @@
 
 7. Go Live in YouTube Studio.
     * The sound operator will have muted the house sound at this point, so from 10 minutes before to 5 minutes before, the stream will show the title slide and silence.  **Note**: during the silent period, OBS may reduce the audio bitrate which may cause YouTube Studio to pop up a suggestion to increase the audio bitrate. No action is needed; this will go away when the prelude starts and the house sound is turned up.
+    * Once streaming the title slide + silence, switch the green light on.  This indicates to Pastor that the stream is up.
 
 8. About 5 minutes before Bible Study begins, the organist/pianist will start playing a prelude.  At this point:
     * Unlock the Program row and hot swap the organ camera to the program output.
     * Advance to the Bible study layout slide.
     * When the prelude is finished, use the Auto transition to put pastor (lectern camera) + layout + tablet output to program.
     * Remember to put the slides back into drive mode before Bible study finishes.
+    * Turn the red light on which indicates that live audio + video are being streamed.
 
 ## During Bible Study
 
@@ -80,6 +82,7 @@
 ## Between Bible Study and Service
 
 1. When Bible Study concludes, end the event in YouTube Studio.  In OBS Studio, Stop Streaming and Stop Recording.
+    * Turn off the red and green lights.
 
 2. Raise the projector screen and turn off the projector -- unless the projector will be used during service.
 
@@ -88,6 +91,10 @@
 4. In YouTube Studio > Content > Live Upcoming Event, locate the upcoming live event for Worship Service.  Click the "View Live in Control Room" icon which looks like this: `((o))`
 
 5. 10 minutes before service, start streaming and start recording in OBS.  Put the title slide on.  When YouTube Studio indicates the stream is present, Go Live.
+    * Turn on the green light, indicating to Pastor that the stream is up and sending the title slide + silence.
+
+6. Approximately 5 minutes before service, the organist/pianist will start playing a prelude.  Switch to the organ/piano camera and the sound operator will bring the sound up.  
+    * Turn on the red light indicating that live video + audio are streaming.
 
 ## During Service
 
@@ -100,6 +107,7 @@
 ## After Service
 
 1. End the live event in YouTube Studio.  In OBS, stop streaming and stop recording.
+    * Turn off the red and green lights.
 
 2. The video recordings for Bible Study and Worship are located in the Videos folder. Copy the video files to `OneDrive\Holy Cross Lutheran Church\Livestream Recordings`
 
