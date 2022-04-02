@@ -52,10 +52,11 @@ Below are the following recognized commands:
 
 - [set](#set)
 
-- [liturgy](#liturgy)
+- [liturgy](#liturgy) - deprecated
 - [break](#break)
+- [liturgyresponsive](#liturgyresponsive)
 
-- [tlverse](#titled-liturgy-verse)
+- [tlverse](#titled-liturgy-verse) - deprecated
 
 - [video](#video)
 - [fullimage](#full-image)
@@ -129,7 +130,50 @@ Use: 'premultiplied'
 
     #set("global.rendermode.alpha", "premultiplied")
 
-# Liturgy
+# Liturgy Responsive
+
+Used to define a block of liturgy with statements and responses.
+
+## Use:
+
+    #liturgyresponsive {
+        <line speaker="ASupportedSpeaker">
+         <text>A statement.</text>
+        </line>
+        <line speaker="AnotherSupportedSpeaker">
+         <text>A response.</text>
+        </line>
+    }
+
+## Speakers
+The default speakers are:
+
+- P - Pastor
+- C - Congregation
+- A - Assistant
+- L - Leader
+- R - Responder
+- $ - None
+
+In the Liturgy source text the character sequence ' T ' will be rendered as a special LSBSymbol character 'T'
+
+## Render Behaviour
+
+    #liturgyresponsive
+    {
+     <line speaker='P'>
+      <text>In the name of the Father and of the </text>
+      <text altfont='LSBSymbol'>T</text>
+      <text> Son and of the Holy Spirit.</text>
+     </line>
+     <line speaker='C'>
+      <text>Amen.</text>
+     </line>
+    }
+
+TODO: Add Image Here
+
+# Liturgy - deprecated
 
 Used to apply liturgy layout rules to text.
 
@@ -202,7 +246,7 @@ The break command is valid within the #liturgy source text. It will force a slid
     }
 
 
-# Titled Liturgy Verse
+# Titled Liturgy Verse - deprecated
 
 Renders Liturgy As Centred Text with a title and refence.
 
