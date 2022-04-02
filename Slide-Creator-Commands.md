@@ -1,7 +1,10 @@
 # Slide Creation Steps
 
-**N.B.** Ensure display settings > Scaling is set to 100% on all monitors connected to your system.  If any monitor has a different value,
-the liturgy slides will render the wrong size and the text will be incorrectly spaced.
+**N.B.** If using a Slide Creater version lower than 1.7.2.020, ensure Display Settings > Scaling is set to 100% on all monitors connected to your system.  If any monitor has a different value, the liturgy slides will render the wrong size and the text will be incorrectly spaced.
+
+## Worship Service Slides
+
+**N.B.** For communion Sundays: even though the distribution is typically not streamed, make the slide deck for the full service, this is so the portions after communion can be shown on the displays in the church parlour.
 
 1. Log in to Lutheran Service Builder.  Make a copy of the service to avoid altering the original.  Add your initials to the beginning of the copy.
 
@@ -13,7 +16,8 @@ the liturgy slides will render the wrong size and the text will be incorrectly s
 
 5. Click Render, check for warnings, errors, required manual interventions.
 
-6. Add the required assets: title slide, bells audio file.
+6. Add the required assets: title slide, bells audio file, pre-recorded anthem video file if applicable.
+**N.B.** Remove non alphanumeric characters (parentheses, etc.) from asset file names before importing, otherwise Slide Creater will give compile errors.
 
 7. Make the required manual interventions: prelude, anthem, sermon, postlude.  Refer to the command reference below in this page.
 Change any part of the lines containing `MANUAL UPDATE` - the color will change from grey and it will be ignored in future rendering.
@@ -24,6 +28,20 @@ If streaming only the 11:00 service, you may remove anything that appears only f
 9. Render again, ensure there are no errors or manual interventions required.
 
 10. Export the slides, and upload them to the livestream slides OneDrive folder.
+
+## Bible Study Slides
+
+1. Download the `BibleClassTemplate.trusty.zip` template from the service preparation folder.  Also download the thumbnail image for the week.
+
+2. In Slide Creater > File > Trusty Open -- open the template.
+
+3. Add Assets button - add the thumbnail.
+
+4. Insert the thumbnail at the appropriate manual update point - update/replace the `#fitimage` command.
+
+5. Update the `#customtext` command with the title and date of the Bible class.
+
+6. Render the slides, and if there are no issues, then Publish.  Upload the slides to the livestream slides OneDrive folder.
 
 # Slide Creator Command Reference
 
