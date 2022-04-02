@@ -35,45 +35,36 @@
 
 10. After OBS and Integrated Presenter are running, check to make sure the video image from the program output displays in the OBS window.  Move a camera or perform a transition to ensure OBS is processing video and not stuck on the last received frame.  If there are any problems, or if an error dialog displays when starting OBS, the streaming computer will probably need to be re-booted to resolve the issue.  Do this check well before the livestream is supposed to start.
 
-11. Have the sound operator send some sound to the livestream mix to make sure audio input from the sound system is making it to OBS.  Check that the audio input in OBS has a 12.0 dB boost (this is visible above the VU meter for the SQ6 ASIO device).
+11. Have the sound operator send some sound to the livestream mix to make sure audio input from the sound system is making it to OBS.  Check that the audio input in OBS has a 12.0 dB boost (this is visible above the VU meter for the DANTE 1/2 device).
 
 ## Bible Study Preparation
 
-1. In Integrated Presenter, open the Aux Output, Advanced PIP Control, and Advanced PIP Location views.
+1. In Integrated Presenter, open the Aux Output and Advanced PIP Control views.
 
-2. There's a new Bible study layout that optimizes space and allows the PIP to be stationary throughout:
-    * Set BKGD to the lectern camera.  The camera operator will position pastor in the bottom right of the shot.
-    * Set the PIP Fill Source to PROJ, i.e. Pastor's PowerPoint.
-    * Set the PIP to 70% scale, align it center-left (4 key on the number pad), and snap it into place.
-    * USK1 will layer the PIP on top of the camera feed.
-    * Slide Creater will have produced a slide with the class title and date. Set Liturgy to Tie.  DSK1 will put this slide on the top layer. 
+2. The new Bible class slide template includes the layout with PowerPoint on the left, Pastor on the right and the class title in the lower third.  Integrated presenter includes a PIP location preset called `BCLASS` that matches this.  This will be invoked a few steps later.
 
-3. Take the slides out of Drive mode - set to None.  Advance to the Bible study title slide.
-
-4. Wait until pastor has logged into the tablet before using the "On Air" key to route the tablet's output to the projector.
-
-5. In YouTube Studio > Content > Live Upcoming Event, locate the upcoming live event for Bible Study.  Click the "View Live in Control Room" icon which looks like this: `((o))`
+3. In YouTube Studio > Content > Live Upcoming Event, locate the upcoming live event for Bible Study.  Click the "View Live in Control Room" icon which looks like this: `((o))`
 
     **N.B.:** Use all the default settings in YouTube Studio.  The stream key, etc., are already set to match OBS' output.
 
     **N.B:** Do NOT click "Go Live" yet. We have only one chance to start and end the event.  Therefore, go live only after completing setup.  Also, don't end an event until it has completed.  Once ended, an event cannot be restarted.
 
-6. Start streaming and recording 10 minutes before the Bible study start time.   Make sure the video display is showing in the YouTube Studio preview (about 30 seconds after clicking "start streaming" in OBS).    If no sound is being sent to the livestream mix prior to the prelude (normally the case), then YouTube Studio may display a warning about the audio bitrate being too low - this is OK.  Don't worry about extra footage at the start of the recording; video recordings are trimmed in an editor before being uploaded or distributed.
+4. Start streaming and recording 10 minutes before the Bible study start time.   Make sure the video display is showing in the YouTube Studio preview (about 30 seconds after clicking "start streaming" in OBS).    If no sound is being sent to the livestream mix prior to the prelude (normally the case), then YouTube Studio may display a warning about the audio bitrate being too low - this is OK.  Don't worry about extra footage at the start of the recording; video recordings are trimmed in an editor before being uploaded or distributed.
 
-7. Go Live in YouTube Studio.
+5. Go Live in YouTube Studio.
     * The sound operator will have muted the house sound at this point, so from 10 minutes before to 5 minutes before, the stream will show the title slide and silence.  **Note**: during the silent period, OBS may reduce the audio bitrate which may cause YouTube Studio to pop up a suggestion to increase the audio bitrate. No action is needed; this will go away when the prelude starts and the house sound is turned up.
     * Once streaming the title slide + silence, switch the green light on.  This indicates to Pastor that the stream is up.
 
-8. About 5 minutes before Bible Study begins, the organist/pianist will start playing a prelude.  At this point:
+6. About 5 minutes before Bible Study begins, the organist/pianist will start playing a prelude.  At this point:
     * Unlock the Program row and hot swap the organ camera to the program output.
     * Advance to the Bible study layout slide.
     * When the prelude is finished, use the Auto transition to put pastor (lectern camera) + layout + tablet output to program.
     * Remember to put the slides back into drive mode before Bible study finishes.
     * Turn the red light on which indicates that live audio + video are being streamed.
 
-## During Bible Study
+7. When the prelude finishes, click the BCLASS option in the PIP controls area, then use the Auto transition to take.  This will put the layout on air.
 
-* Alternate between lectern + slides + layout and the center camera every few minutes at appropriate breaks in the content.
+## During Bible Study
 
 * If you need to remove the signal going to the Aux output (which feeds the projector), hold 'z' (set aux output source) and press 'b'.
 
@@ -102,7 +93,11 @@
 
 * Keep an eye on OBS - the bitrate should hover around 10000 Kb/s for our HD1080p stream settings.  Also watch the chat feed in YouTube Studio -- look for reports about stream issues, especially if they originate from multiple viewers around the same time.
 
-* If the service includes communion, end the stream and stop streaming and recording after announcements and before communion begins.
+* If the service includes communion, we will end the live event after announcements and before communion begins, unless otherwise instructed by Pastor:
+    * Set the Slide Control mode to None and advance to the last slide linking to the Holy Cross service video series.  Take this slide to put it on air.
+    * End the live event in YouTube studio.
+    * Rewind in the slide deck to the previous point (this will be near the start of distribution).
+    * Put slide control mode back to Drive, then continue through the remaining portion of the service normally.  This is so attendees in the parlour can see the rest of the service.
 
 ## After Service
 
