@@ -130,6 +130,7 @@ Use: 'premultiplied'
 
     #set("global.rendermode.alpha", "premultiplied")
 
+
 # Liturgy Responsive
 
 Used to define a block of liturgy with statements and responses.
@@ -137,25 +138,28 @@ Used to define a block of liturgy with statements and responses.
 ## Use:
 
     #liturgyresponsive {
-        <line speaker="ASupportedSpeaker">
+        <line speaker='aCaller'>
          <text>A statement.</text>
         </line>
-        <line speaker="AnotherSupportedSpeaker">
+        <line speaker='aResponder'>
          <text>A response.</text>
         </line>
     }
 
 ## Speakers
-The default speakers are:
+
+Callers are:
 
 - P - Pastor
-- C - Congregation
 - A - Assistant
 - L - Leader
-- R - Responder
-- $ - None
 
-In the Liturgy source text the character sequence ' T ' will be rendered as a special LSBSymbol character 'T'
+Responders are:
+
+- R - Responder
+- C - Congregation
+
+The sign of the cross can be inserted by using the symbol ' T ' with the LSBSymbol altfont.
 
 ## Render Behaviour
 
@@ -171,7 +175,7 @@ In the Liturgy source text the character sequence ' T ' will be rendered as a sp
      </line>
     }
 
-TODO: Add Image Here
+![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/SlideCreator/img/ExampleLiturgyResponsive.png)
 
 # Liturgy - deprecated
 
