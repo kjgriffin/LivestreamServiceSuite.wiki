@@ -54,7 +54,7 @@ Below are the following recognized commands:
 
 - [liturgy](#liturgy) - deprecated
 - [break](#break)
-- [liturgyresponsive](#liturgyresponsive)
+- [liturgyresponsive](#liturgy-responsive)
 
 - [tlverse](#titled-liturgy-verse) - deprecated
 
