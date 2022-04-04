@@ -39,7 +39,7 @@
 
 ## Bible Study Preparation
 
-1. In Integrated Presenter, open the Aux Output and Advanced PIP Control views.
+1. In Integrated Presenter, open the Aux Output and Advanced PIP Control views.  Once pastor has logged into the tablet, in the Aux Output column, route `PROJ` to the projector to put Pastor's tablet output on the projector screen.
 
 2. The new Bible class slide template includes the layout with PowerPoint on the left, Pastor on the right and the class title in the lower third.  Integrated presenter includes a PIP location preset called `BCLASS` that matches this.  This will be invoked a few steps later.
 
@@ -49,20 +49,17 @@
 
     **N.B:** Do NOT click "Go Live" yet. We have only one chance to start and end the event.  Therefore, go live only after completing setup.  Also, don't end an event until it has completed.  Once ended, an event cannot be restarted.
 
-4. Start streaming and recording 10 minutes before the Bible study start time.   Make sure the video display is showing in the YouTube Studio preview (about 30 seconds after clicking "start streaming" in OBS).    If no sound is being sent to the livestream mix prior to the prelude (normally the case), then YouTube Studio may display a warning about the audio bitrate being too low - this is OK.  Don't worry about extra footage at the start of the recording; video recordings are trimmed in an editor before being uploaded or distributed.
+4. Start streaming and recording 10 minutes before the Bible study start time.   Make sure the video display is showing in the YouTube Studio preview (about 30 seconds after clicking "start streaming" in OBS).    If no sound is being sent to the livestream mix prior to the prelude (normally the case), then YouTube Studio may display a warning about the audio bitrate being too low - this is OK - it will go away on its own a minute or so after audio is un-muted.  Don't worry about extra footage at the start of the recording; video recordings are trimmed in an editor before being uploaded or distributed.
 
 5. Go Live in YouTube Studio.
     * The sound operator will have muted the house sound at this point, so from 10 minutes before to 5 minutes before, the stream will show the title slide and silence.  **Note**: during the silent period, OBS may reduce the audio bitrate which may cause YouTube Studio to pop up a suggestion to increase the audio bitrate. No action is needed; this will go away when the prelude starts and the house sound is turned up.
     * Once streaming the title slide + silence, switch the green light on.  This indicates to Pastor that the stream is up.
 
 6. About 5 minutes before Bible Study begins, the organist/pianist will start playing a prelude.  At this point:
-    * Unlock the Program row and hot swap the organ camera to the program output.
-    * Advance to the Bible study layout slide.
-    * When the prelude is finished, use the Auto transition to put pastor (lectern camera) + layout + tablet output to program.
-    * Remember to put the slides back into drive mode before Bible study finishes.
+    * Advance to the organ prelude slide.  The soundboard operator will un-mute the sound.
     * Turn the red light on which indicates that live audio + video are being streamed.
 
-7. When the prelude finishes, click the BCLASS option in the PIP controls area, then use the Auto transition to take.  This will put the layout on air.
+7. When the prelude finishes, click the BCLASS option in the PIP controls area, then use the Auto transition to take.  This will put the tablet + pastor + layout on air.
 
 ## During Bible Study
 
@@ -94,9 +91,9 @@
 * Keep an eye on OBS - the bitrate should hover around 10000 Kb/s for our HD1080p stream settings.  Also watch the chat feed in YouTube Studio -- look for reports about stream issues, especially if they originate from multiple viewers around the same time.
 
 * If the service includes communion, we will end the live event after announcements and before communion begins, unless otherwise instructed by Pastor:
-    * Set the Slide Control mode to None and advance to the last slide linking to the Holy Cross service video series.  Take this slide to put it on air.
+    * Set the Slide Control mode to **Skip** and advance to the last slide linking to the Holy Cross service video series.  Take this slide to put it on air.
     * End the live event in YouTube studio.
-    * Rewind in the slide deck to the previous point (this will be near the start of distribution).
+    * Rewind in the slide deck to the previous point (this will be near the start of distribution), then use the slide control Take button.
     * Put slide control mode back to Drive, then continue through the remaining portion of the service normally.  This is so attendees in the parlour can see the rest of the service.
 
 ## After Service
