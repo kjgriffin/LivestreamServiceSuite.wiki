@@ -12,7 +12,11 @@
 
 3. On the bulletin, use Save As.  Put the saved webpage (.html file) + associated file folder in Service Prep OneDrive folder.
 
-4. Open Slide Creater - import the HTML file.
+4. Open Slide Creater.  
+    * Depending on the church season, you may need to import a new color scheme.  These will have names of the format `Xenon.<colour>.lib.json` and will 
+      be in the Livestream Prep folder.  Download the file.  In Slide Creater, switch to the Layouts tab and use the Import Library button to import the 
+      file.
+    * In Slide Creater, on the Assets tab, import the HTML bulletin file saved from Lutheran Service Builder.
 
 5. Click Render, check for warnings, errors, required manual interventions.
 
