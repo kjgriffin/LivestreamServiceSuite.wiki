@@ -29,7 +29,7 @@ For reference:
 
 ## Purple
 ### Theme:
-![#452351](https://via.placeholder.com/15/452351/000000?text=+) `#ff452351`
+`#ff452351`
 ### Use:
 
     #var("Xenon.CommonColored@color-main", ```"#ff452351"```)
