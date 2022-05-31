@@ -29,7 +29,8 @@ For reference:
 
 ## Purple
 ### Theme:
-`#452351` `#ff452351`
+`#452351`
+`#ff452351`
 ### Use:
 
     #var("Xenon.CommonColored@color-main", ```"#ff452351"```)
