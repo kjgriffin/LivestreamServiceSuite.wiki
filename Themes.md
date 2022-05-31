@@ -72,4 +72,11 @@ Is the Easter variation, recommended to change the pale-pink to a pale-blue if u
     #var("Xenon.CommonColored@text-alt", ```"#fff9ceee"```)
     #var("Xenon.CommonColored@text-sub", ```"#ff474747"```)
 
-## Red (unimplemented)
+## Red
+### Theme:
+`#ff92162b`
+
+### Use:
+
+    #var("Xenon.CommonColored@color-main", ```"#ff92162b"```)
+    #var("Xenon.CommonColored@text-alt", ```"#ff92162b"```)
