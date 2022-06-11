@@ -15,7 +15,10 @@
 4. Open Slide Creater.  
     * Depending on the church season, you may need to import a new color scheme.  These will have names of the format `Xenon.<colour>.lib.json` and will 
       be in the Livestream Prep folder.  Download the file.  In Slide Creater, switch to the Layouts tab and use the Import Library button to import the 
-      file.
+      file.`
+    * If using PIP Hymns and Creeds check the boxes `UsePIPHymns` and `UsePIPCreeds`.  
+      **N.B.** When opening a presentation with PIP Hymns in Integrated Presenter, you'll need conditions enabled.  Refer to the Stream Operators Checklist for this.
+      ![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/SlideCreator/img/ImportWithPips.png)
     * In Slide Creater, on the Assets tab, import the HTML bulletin file saved from Lutheran Service Builder.
 
 5. Click Render, check for warnings, errors, required manual interventions.
