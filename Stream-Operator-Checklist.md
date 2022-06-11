@@ -30,6 +30,12 @@
 
 9. Integrated presenter setup:
     * Connect to the switcher.
+    * If using PIP Hymns and PIP Creeds, enable Condition 2 which is disabled by default:
+
+    ![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/IntegratedPresenter/img/ConditionsDefault.png)
+    * Notes about using PIP Hymns:    
+        * The Setup PIP step will change the scaling, masking and position of the PIP - so if you have set up something for an anthem, this will overwrite your settings. To avoid this, temporarily disable condition 2 to not run the PIP hymn right before an anthem.
+        * PIP hymns will never set/change the PIP fill source, so before the start of the service you must manually select the PIP fill.  Typically, this will be BACK though sometimes the organ camera is appropriate.
     * Open the slide presentation for the upcoming event.  Bible study may have its own slides, or its slides may be at the beginning of the worship service slides.
     * Drag the key and slides windows to their corresponding tiles on the multiviewer.  Use the 'f' key to full-size them within their tiles.
 
