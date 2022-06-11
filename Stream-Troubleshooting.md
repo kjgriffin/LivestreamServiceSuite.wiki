@@ -4,6 +4,7 @@ A guide to identifying and resolving issues encountered while streaming.
 
 1. [Metallic Buzzing Distorting Stream Audio](#Metallic-Buzzing-Distorting-Stream-Audio)
 2. [Insufficient Uplink Bitrate to Maintain the Stream](#Insufficient-Uplink-Bitrate-to-Maintain-the-Stream)
+3. [PIP Hymn setup actions do not execute](#PIP-Hymn-setup-actions-do-not-execute)
 
 ## Metallic Buzzing Distorting Stream Audio
 
@@ -38,3 +39,19 @@ Due to congestion somewhere between the computer and YouTube (e.g. Wi-Fi network
 ### Solution
 
 **TODO**: Document how to reduce the bitrate in OBS, e.g. drop to 720p or 540p.
+
+## PIP Hymn setup actions do not execute
+
+### Issue
+
+PIP Hymn setup actions are skipped and do not execute: 
+
+![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/IntegratedPresenter/img/ConditionalsExecuting.png)
+
+### Solution
+
+PIP Hymn setup actions require Integrated Presenter Condition 2, which is disabled by default:
+
+![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/IntegratedPresenter/img/ConditionsDefault.png)
+
+Enable Condition 2 so that the actions will execute.
