@@ -18,7 +18,8 @@
 
 3. Plug in the pulpit and lectern cameras.
 
-4. On the balcony, plug in the organ camera.  Turn on the spot light for the organ, set the switch to 2 (II).  If using PIP hymns, ensure the back camera is on: the power button is on the camera's front, below and to the left of the lens, it is also recessed slightly: `<adding-photo-today>`
+4. On the balcony, plug in the organ camera.  Turn on the spot light for the organ, set the switch to 2 (II).  If using PIP hymns, ensure the back camera is on: the power button is on the camera's front, below and to the left of the lens, it is also recessed slightly:
+![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/OperatorInstructions/back-camera-power-button.jpg)
 
 5. Turn on the projector.
 
