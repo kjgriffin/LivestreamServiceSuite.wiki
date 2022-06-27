@@ -129,7 +129,7 @@
 
 7. Initiate sequenced power down of the A/V equipment using the switch in the balcony.
 
-8. Unplug the organ camera and turn off the spot light.
+8. Unplug the organ camera and turn off the spot light.  Turn off the back camera - press and hold the power button for 2 seconds.
 
 9. Unplug the pulpit and lectern cameras.
 
