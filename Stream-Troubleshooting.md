@@ -5,6 +5,7 @@ A guide to identifying and resolving issues encountered while streaming.
 1. [Metallic Buzzing Distorting Stream Audio](#Metallic-Buzzing-Distorting-Stream-Audio)
 2. [Insufficient Uplink Bitrate to Maintain the Stream](#Insufficient-Uplink-Bitrate-to-Maintain-the-Stream)
 3. [PIP Hymn setup actions do not execute](#PIP-Hymn-setup-actions-do-not-execute)
+4. [No Audio Coming into OBS](#No-Audio-Coming-into-OBS)
 
 ## Metallic Buzzing Distorting Stream Audio
 
@@ -55,3 +56,13 @@ PIP Hymn setup actions require Integrated Presenter Condition 2, which is disabl
 ![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/IntegratedPresenter/img/ConditionsDefault.png)
 
 Enable Condition 2 so that the actions will execute.
+
+## No Audio Coming into OBS
+
+### Issue
+
+OBS shows no audio signal - the VU meters show no audio is present.
+
+### Solution
+
+In OBS, in "Sources", click on "Dante 1/2".  On the "Device" line, it may show something like "device not configured".  Click on "Properties", and select "DVS Receive 1-2 (Dante Virtual Soundcard)".  Check there sound is now coming from the SQ6.  Check that "DVS Receive 1-2 (Dante Virtual Soundcard)" is displayed on the Device line.
