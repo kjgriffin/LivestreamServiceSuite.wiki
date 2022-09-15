@@ -12,15 +12,15 @@
 
 ## On Arrival and Before Bible Study
 
-1. Next to the pastors' room: Ensure the Universal Sequence Controller is on.  If not already on, turn on the sequenced power.
+1. From the balcony, turn on the Sequenced Power Controller.
 
-2. Ensure the chancel step spot lights are on.  The light switch is on the wall near the door leading to the pulpit.
+2. Plug in the organ camera. Turn on the spot light for the organ, set the switch to 2 (II).  Turn on the back camera.  Note the power button is on the camera's front, below and to the left of the lens, it is also recessed slightly:
+
+![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/OperatorInstructions/back-camera-power-button.jpg)
 
 3. Plug in the pulpit and lectern cameras.
 
-4. On the balcony, plug in the organ camera.  Turn on the spot light for the organ, set the switch to 2 (II).  If using PIP hymns, ensure the back camera is on: the power button is on the camera's front, below and to the left of the lens, it is also recessed slightly:
-
-![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/OperatorInstructions/back-camera-power-button.jpg)
+4. Turn on the camera mount controller (unit on the desk with the joystick).  Turning this on after the cameras ensures the cameras are available when the controller scans for them. 
 
 5. Turn on the projector.
 
