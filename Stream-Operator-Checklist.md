@@ -98,11 +98,18 @@
 
 * Keep an eye on OBS - the bitrate should hover around 10000 Kb/s for our HD1080p stream settings.  Also watch the chat feed in YouTube Studio -- look for reports about stream issues, especially if they originate from multiple viewers around the same time.
 
-* If the service includes communion, we will end the live event after announcements and before communion begins, unless otherwise instructed by Pastor:
-    * Set the Slide Control mode to **Skip** and advance to the last slide linking to the Holy Cross service video series.  Take this slide to put it on air.
-    * End the live event in YouTube studio.
-    * Rewind in the slide deck to the previous point (this will be near the start of distribution), then use the slide control Take button.
-    * Put slide control mode back to Drive, then continue through the remaining portion of the service normally.  This is so attendees in the parlour can see the rest of the service.
+* We avoid showing distribution of the sacrament, so there are two options:
+
+Option A): If the order of service includes distribution hymns, show the hymn lyrics and use the organ camera as the PIP fill source.  Refer to the Slider Creator Commands page for instructions on changing the fill source from BACK to ORGAN when creating the presentation.
+
+**or**
+
+Option B): End the service after announcements and before communion begins:
+
+* Set the Slide Control mode to **Skip** and advance to the last slide linking to the Holy Cross service video series.  Take this slide to put it on air.
+* End the live event in YouTube studio.  Stop recording and streaming in OBS.
+* Rewind in the slide deck to the previous point (this will be near the start of distribution), then use the slide control Take button.
+* Put slide control mode back to Drive, then continue through the remaining portion of the service normally.  This is so attendees in the parlour can see the rest of the service.
 
 ## After Service
 
