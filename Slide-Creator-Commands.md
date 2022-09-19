@@ -19,6 +19,7 @@
     * If using PIP Hymns and Creeds check the boxes `UsePIPHymns` and `UsePIPCreeds`.  
       **N.B.** When opening a presentation with PIP Hymns in Integrated Presenter, you'll need conditions enabled.  Refer to the Stream Operators Checklist for this.
       ![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/SlideCreator/img/ImportWithPips.png)
+    * Also, as of Slide Creater 1.8.0.11, check the box for ForcePsalmsAsTitledLiturgy
     * In Slide Creater, on the Assets tab, import the HTML bulletin file saved from Lutheran Service Builder.
 
 5. Click Render, check for warnings, errors, required manual interventions.
