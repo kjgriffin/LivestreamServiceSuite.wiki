@@ -80,3 +80,16 @@ Is the Easter variation, recommended to change the pale-pink to a pale-blue if u
 
     #var("Xenon.CommonColored@color-main", ```"#ff92162b"```)
     #var("Xenon.CommonColored@text-alt", ```"#ff92162b"```)
+
+## All Saints' Day
+
+Gold / light blue
+
+### Use:
+
+    #var("Xenon.CommonColored@color-main", ```"#ffffebaf"```)
+    #var("Xenon.CommonColored@color-alt", ```"#FFCC00FF"```)
+    #var("Xenon.CommonColored@color-sub", ```"#ff88eeff"```)
+    #var("Xenon.CommonColored@text-main", ```"#ff474747"```)
+    #var("Xenon.CommonColored@text-alt", ```"#ff88eeff"```)
+    #var("Xenon.CommonColored@text-sub", ```"#ff474747"```)
