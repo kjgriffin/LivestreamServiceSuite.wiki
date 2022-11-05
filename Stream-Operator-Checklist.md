@@ -14,7 +14,7 @@
 
 1. Turn on the television in the nursery - there will be a remote control on the shelf.
 
-2. Turn on the TV in the parlour.
+2. Turn on the television in the parlour.
 
 3. From the balcony, turn on the Sequenced Power Controller.
 
