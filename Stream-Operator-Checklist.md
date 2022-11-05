@@ -12,25 +12,29 @@
 
 ## On Arrival and Before Bible Study
 
-1. From the balcony, turn on the Sequenced Power Controller.
+1. Turn on the television in the nursery - there will be a remote control on the shelf.
 
-2. Plug in the organ camera. Turn on the spot light for the organ, set the switch to 2 (II).  Turn on the back camera.  Note the power button is on the camera's front, below and to the left of the lens, it is also recessed slightly:
+2. Turn on the TV in the parlour.
+
+3. From the balcony, turn on the Sequenced Power Controller.
+
+4. Plug in the organ camera. Turn on the spot light for the organ, set the switch to 2 (II).  Turn on the back camera.  Note the power button is on the camera's front, below and to the left of the lens, it is also recessed slightly:
 
 ![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/OperatorInstructions/back-camera-power-button.jpg)
 
-3. Plug in the pulpit and lectern cameras.
+5. Plug in the pulpit and lectern cameras.
 
-4. Turn on the camera mount controller (unit on the desk with the joystick).  Turning this on after the cameras ensures the cameras are available when the controller scans for them. 
+6. Turn on the camera mount controller (unit on the desk with the joystick).  Turning this on after the cameras ensures the cameras are available when the controller scans for them. 
 
-5. Turn on the projector.
+7. Turn on the projector.
 
-6. Lower the projector screen.
+8. Lower the projector screen.
 
-7. Log into the streaming computer.
+9. Log into the streaming computer.
 
-8. Open Chrome and use the shortcut to go to YouTube Studio.  Open OBS.  Open Integrated Presenter.
+10. Open Chrome and use the shortcut to go to YouTube Studio.  Open OBS.  Open Integrated Presenter.
 
-9. Integrated presenter setup:
+11. Integrated presenter setup:
     * Connect to the switcher.
     * If using PIP Hymns and PIP Creeds, enable Condition 2 which is disabled by default:
 
@@ -41,9 +45,9 @@
     * Open the slide presentation for the upcoming event.  Bible study may have its own slides, or its slides may be at the beginning of the worship service slides.
     * Drag the key and slides windows to their corresponding tiles on the multiviewer.  Use the 'f' key to full-size them within their tiles.
 
-10. After OBS and Integrated Presenter are running, check to make sure the video image from the program output displays in the OBS window.  Move a camera or perform a transition to ensure OBS is processing video and not stuck on the last received frame.  If there are any problems, or if an error dialog displays when starting OBS, the streaming computer will probably need to be re-booted to resolve the issue.  Do this check well before the livestream is supposed to start.
+12. After OBS and Integrated Presenter are running, check to make sure the video image from the program output displays in the OBS window.  Move a camera or perform a transition to ensure OBS is processing video and not stuck on the last received frame.  If there are any problems, or if an error dialog displays when starting OBS, the streaming computer will probably need to be re-booted to resolve the issue.  Do this check well before the livestream is supposed to start.
 
-11. Have the sound operator send some sound to the livestream mix to make sure audio input from the sound system is making it to OBS.  Check that the audio input in OBS has a 12.0 dB boost (this is visible above the VU meter for the DANTE 1/2 device).
+13. Have the sound operator send some sound to the livestream mix to make sure audio input from the sound system is making it to OBS.  Check that the audio input in OBS has a 12.0 dB boost (this is visible above the VU meter for the DANTE 1/2 device).
 
 ## Bible Study Preparation
 
