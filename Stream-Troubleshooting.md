@@ -6,6 +6,7 @@ A guide to identifying and resolving issues encountered while streaming.
 2. [Insufficient Uplink Bitrate to Maintain the Stream](#Insufficient-Uplink-Bitrate-to-Maintain-the-Stream)
 3. [PIP Hymn setup actions do not execute](#PIP-Hymn-setup-actions-do-not-execute)
 4. [No Audio Coming into OBS](#No-Audio-Coming-into-OBS)
+5. [Uploaded Slides not Appearing in OneDrive](#Uploaded-Slides-Not-Appearing-In-OneDrive)
 
 ## Metallic Buzzing Distorting Stream Audio
 
@@ -66,3 +67,18 @@ OBS shows no audio signal - the VU meters show no audio is present.
 ### Solution
 
 In OBS, in "Sources", click on "Dante 1/2".  On the "Device" line, it may show something like "device not configured".  Click on "Properties", and select "DVS Receive 1-2 (Dante Virtual Soundcard)".  Check there sound is now coming from the SQ6.  Check that "DVS Receive 1-2 (Dante Virtual Soundcard)" is displayed on the Device line.
+
+## Uploaded Slides not Appearing in OneDrive
+
+### Issue
+
+You've uploaded your slides to the dated folder on `livestream-slides`.  When you arrive Sunday, the streaming computer shows that OneDrive folder is empty.  Also, trying to copy older files from `livestream-slides` or `livestream-serviceprep` to C: results in _Error 0x8007016a : Cloud File provider Is Not Working_.
+
+### Solution: 
+
+The cause is not yet known, but the computer can get signed out of OneDrive, meaning the local folder is not syncing with the cloud.  To resolve this:
+
+1. Find the OneDrive cloud icon in the taskbar.  It may have a line or red 'X' through it indicating it's disabled.
+2. Right click the icon and when prompted, sign in using the provided credentials.
+3. OneDrive will begin syncing immediately, and your slides should be available within a minute or two.
+
