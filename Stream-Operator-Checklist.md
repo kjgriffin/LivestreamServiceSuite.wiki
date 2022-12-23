@@ -77,7 +77,7 @@
 
 * If you need to remove the signal going to the Aux output (which feeds the projector), hold 'z' (set aux output source) and press 'b'.
 
-* Keep an eye on OBS - the bitrate should hover around 10000 Kb/s for our HD1080p stream settings.  Also watch the chat feed in YouTube Studio -- look for reports about stream issues, especially if they originate from multiple viewers around the same time.
+* Keep an eye on OBS - the bitrate should hover around 18000 Kb/s for our HD1080p stream settings.  Also watch the chat feed in YouTube Studio -- look for reports about stream issues, especially if they originate from multiple viewers around the same time.
 
 ## Between Bible Study and Service
 
@@ -100,7 +100,7 @@
 
 * The slideshow will preset and take most of the camera shots needed.  During longer sections of the service, e.g. sermon and prayers, keep any eye on the time on shot counter.  Dissolve / cut between cameras as appropriate (coordinate these transitions to coincide with breaks in pastor's speech).
 
-* Keep an eye on OBS - the bitrate should hover around 10000 Kb/s for our HD1080p stream settings.  Also watch the chat feed in YouTube Studio -- look for reports about stream issues, especially if they originate from multiple viewers around the same time.
+* Keep an eye on OBS - the bitrate should hover around 18000 Kb/s for our HD1080p stream settings.  Also watch the chat feed in YouTube Studio -- look for reports about stream issues, especially if they originate from multiple viewers around the same time.
 
 * We avoid showing distribution of the sacrament, so there are two options:
 
