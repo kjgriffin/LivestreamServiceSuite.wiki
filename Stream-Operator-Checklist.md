@@ -122,27 +122,19 @@ Option B): End the service after announcements and before communion begins:
 
 2. The video recordings for Bible Study and Worship are located in the Videos folder. Copy the video files to `OneDrive\Holy Cross Lutheran Church\Livestream Recordings`
 
-3. Rip the audio tracks from the Bible study and worship video recordings.  FFMPEG is added to %PATH%  so the command can be invoked from any directory:
+3. Close Integrated Presenter, OBS, and Chrome, and lock the streaming computer.
 
-    ```
-    ffmpeg -i <input_file> <outputfile.wav>
-    ```
+4. Initiate sequenced power down of the A/V equipment using the switch in the balcony.  Switch off the camera controller joystick unit.
 
-4. Copy the audio files to `OneDrive\Holy Cross Lutheran Church\Livestream-Audio-Recordings`
+5. Unplug the organ camera and turn off the spot light.  Turn off the back camera - press and hold the power button for 2 seconds.
 
-5. Process the chat logs from Bible Study and Service.  
-    * Launch Ubuntu
-    * Navigate to `/home/avuser/chat`
-    * Go to YouTube, to the Holy Cross channel.  Get the links to the Bible Study and Service.  Note: it takes perhaps 5 minutes after a stream is completed before the chat is prepared.
+6. Unplug the pulpit and lectern cameras.
+
+7. Process the chat logs from Bible Study and Service.  Download the chat collector script.
+    * Open any Linux command shell
+    * Open a browser and go to YouTube, to the Holy Cross channel.  Get the links to the Bible Study and Service.  Note: it can take up to 24 hours after a stream is completed before the chat is displayed, so do this from home later in the day, or the next week.
     * For each link, invoke `./script.bash <video_link>`
-
-6. Close Integrated Presenter, OBS, and Chrome, and lock the streaming computer.
-
-7. Initiate sequenced power down of the A/V equipment using the switch in the balcony.
-
-8. Unplug the organ camera and turn off the spot light.  Turn off the back camera - press and hold the power button for 2 seconds.
-
-9. Unplug the pulpit and lectern cameras.
+    * Email the .txt chat log files to the church office.
 
 ## Streaming Computer Maintenance
 
