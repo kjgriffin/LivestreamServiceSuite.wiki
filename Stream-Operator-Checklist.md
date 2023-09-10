@@ -52,6 +52,13 @@
 ## Bible Study Preparation
 
 1. In Integrated Presenter, open the Aux Output and Advanced PIP Control views.  Once pastor has logged into the tablet, in the Aux Output column, route `PROJ` to the projector to put Pastor's tablet output on the projector screen.
+* Also, the projector input source selector (Presentation Switcher/Scaler VP-440) will need to be set to `HDMI1` to select pastor's tablet.  Otherwise it will lock onto the streaming computer's signal as the streaming computer will likely have been powered on before pastor's tablet was plugged in.  The inputs to the VP-440 are as follows:
+    * HDMI_1 = centre floor
+    * HDMI_2 = pulpit
+    * HDMI_3 = balcony computer input
+    * HDMI_4 = lectern
+    * PCin1 = _disconnected_
+    * PCin2 = _disconnected_
 
 2. The new Bible class slide template includes the layout with PowerPoint on the left, Pastor on the right and the class title in the lower third.  Integrated presenter includes a PIP location preset called `BCLASS` that matches this.  This will be invoked a few steps later.
 
