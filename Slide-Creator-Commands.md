@@ -48,17 +48,19 @@ If streaming only the 11:00 service, you may remove anything that appears only f
 
 ## Bible Study Slides
 
-1. Download the `BibleClassTemplate.trusty.zip` template from the service preparation folder.  Also download the thumbnail image for the week.
+**N.B.** If using a Slide Creater version of `1.10.1` or higher, you must use a newer template that is compatible with the Dynamic Controls feature of Integrated Presenter.  Slide Creater versions `1.10.1` and up will no longer render Bible Study presentations made based on the old `BibleClassTemplate.trusty.zip` template.  You also must have the Google Chrome browser installed on your system.
+
+1. Download the `WIP_BIBLE_CLASS_TEMPLATE_20230603.trusty.trusty.zip` template from the livestream-serviceprep > templates folder.  Also download the thumbnail image for the week.
 
 2. In Slide Creater > File > Trusty Open -- open the template.
 
-3. Add Assets button - add the thumbnail.
+3. Add Assets button - add the thumbnail image file.
 
-4. Insert the thumbnail at the appropriate manual update point - update/replace the `#fitimage` command.
+4. Update the value for `img[thumbnail](image-file-name)` to match the name of the thumbnail asset.
 
-5. Update the `#customtext` command with the title and date of the Bible class.
+5. Update the other required `Manual Update` locations: `title`, `presenter`, `year`, `month`, `day`.  Also update the `EndPage Thumbnail` asset value to match the name of the thumbnail asset.
 
-6. Render the slides, and if there are no issues, then Publish.  Upload the slides to the livestream slides OneDrive folder.
+6. Render the slides, and if there are no issues, Publish.  Upload the slides to the livestream slides OneDrive folder.
 
 # Slide Creator Command Reference
 
