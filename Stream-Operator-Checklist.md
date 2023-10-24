@@ -22,7 +22,7 @@
 
 ![image](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/OperatorInstructions/back-camera-power-button.jpg)
 
-5. Plug in the pulpit and lectern cameras.
+5. Plug in the pulpit and lectern cameras.  Plug in the grand piano camera.
 
 6. Turn on the camera mount controller (unit on the desk with the joystick).  Turning this on after the cameras ensures the cameras are available when the controller scans for them. 
 
@@ -112,6 +112,8 @@
 * We avoid showing distribution of the sacrament, so there are two options:
 
 Option A): If the order of service includes distribution hymns, show the hymn lyrics and use the organ camera as the PIP fill source.  Refer to the Slider Creator Commands page for instructions on changing the fill source from BACK to ORGAN when creating the presentation.
+
+On days where the distribution hymns are played on the grand piano, we want to avoid the frame catching communicants returning to their seats.  There is a new camera installed above the grand piano which will show only the piano, and not catch anyone walking down the aisle.  This camera feeds through the same HDMI network we use to route pastor's tablet during Bible study.  Therefore: set the Presentation Switcher/Scaler VP-440 to `HDMI4` and in Integrated Presenter, change the PIP fill source from ORGAN to PROJECTOR during the distribution hymns.
 
 **or**
 
