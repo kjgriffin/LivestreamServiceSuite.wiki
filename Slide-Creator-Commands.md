@@ -30,6 +30,16 @@
 7. Make the required manual interventions: prelude, anthem, sermon, postlude.  Refer to the command reference below in this page.
 Change any part of the lines containing `MANUAL UPDATE` - the color will change from grey and it will be ignored in future rendering.
 
+8. For the new anthem format that uses Dynamic Control, set the key-value pairs as follows for the anthem graphic overlay:
+```
+            #html
+            {
+                text[title]{Anthem-Title-Goes-Here}
+                text[author]{Composer-Name-Goes-Here}
+                text[band]{Accompanist-Name-Goes-Here}
+                text[name]{Performer-Name-Goes-Here}
+            }
+```
 8. There may be differences between the 8:30 service which is typically not streamed, and the 11:00 service which is streamed.  
 If streaming only the 11:00 service, you may remove anything that appears only for 8:30.  For example, it's common to have an Alleluia and Verse at 8:30, and an anthem at 11:00, so you could remove the Alleluia and Verse.
 
