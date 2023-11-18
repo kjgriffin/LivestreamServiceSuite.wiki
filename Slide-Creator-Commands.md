@@ -40,17 +40,14 @@ Change any part of the lines containing `MANUAL UPDATE` - the color will change 
                 text[name]{Performer-Name-Goes-Here}
             }
 ```
-8. There may be differences between the 8:30 service which is typically not streamed, and the 11:00 service which is streamed.  
+9. There may be differences between the 8:30 service which is typically not streamed, and the 11:00 service which is streamed.  
 If streaming only the 11:00 service, you may remove anything that appears only for 8:30.  For example, it's common to have an Alleluia and Verse at 8:30, and an anthem at 11:00, so you could remove the Alleluia and Verse.
 
-9. **Distribution Hymns** - we avoid showing the distribution on the steam, therefore, switch the PIP fill source from the Back Camera to the organ camera.  Inside the `#script` block for each distribution hymn, change the PIP fill source selection line from:
-
-    ```@<1>arg1:USK1Fill(1)[Fill PIP BACK];```
-
-    to
+10. **Distribution Hymns** - we avoid showing the distribution on the stream, therefore, switch the PIP fill source from the Back Camera to the organ camera.  This is done automatically in newer versions of Slide Creator. Inside the `#script` block for each distribution hymn, verify the PIP source is set to:
 
     ```@<1>arg1:USK1Fill(5)[Fill PIP ORGAN];```
 
+* On days when the distribution hymns are played on the grand piano, we'll use the new grand piano camera to avoid getting worshippers in-frame as they return to their seats.  Refer to the Stream Operator Checklist on how to route the grand piano camera.
 
 10. Render again, ensure there are no errors or manual interventions required.
 
