@@ -60,7 +60,7 @@
     * PCin1 = _disconnected_
     * PCin2 = _disconnected_
 
-2. The new Bible class slide template includes the layout with PowerPoint on the left, Pastor on the right and the class title in the lower third.  Integrated presenter includes a PIP location preset called `BCLASS` that matches this.  This will be invoked a few steps later.
+2. The new Bible class slide template includes dynamic control layouts which will become available after taking the first slide.
 
 3. In YouTube Studio > Content > Live Upcoming Event, locate the upcoming live event for Bible Study.  Click the "View Live in Control Room" icon which looks like this: `((o))`
 
@@ -68,17 +68,14 @@
 
     **N.B:** Do NOT click "Go Live" yet. We have only one chance to start and end the event.  Therefore, go live only after completing setup.  Also, don't end an event until it has completed.  Once ended, an event cannot be restarted.
 
-4. Start streaming and recording 10 minutes before the Bible study start time.   Make sure the video display is showing in the YouTube Studio preview (about 30 seconds after clicking "start streaming" in OBS).    If no sound is being sent to the livestream mix prior to the prelude (normally the case), then YouTube Studio may display a warning about the audio bitrate being too low - this is OK - it will go away on its own a minute or so after audio is un-muted.  Don't worry about extra footage at the start of the recording; video recordings are trimmed in an editor before being uploaded or distributed.
+4. Use the Dynamic Controls panel to show the Title Start slide.  Start streaming and recording after Sunday school classes are dismissed and when adult Bible class is about to begin.   Make sure the video display is showing in the YouTube Studio preview (about 30 seconds after clicking "start streaming" in OBS).    If no sound is being sent to the livestream mix prior to the prelude (normally the case), then YouTube Studio may display a warning about the audio bitrate being too low - this is OK - it will go away on its own a minute or so after audio is un-muted.  Don't worry about extra footage at the start of the recording; video recordings are trimmed in an editor before being uploaded or distributed.
 
-5. Go Live in YouTube Studio.
-    * The sound operator will have muted the house sound at this point, so from 10 minutes before to 5 minutes before, the stream will show the title slide and silence.  **Note**: during the silent period, OBS may reduce the audio bitrate which may cause YouTube Studio to pop up a suggestion to increase the audio bitrate. No action is needed; this will go away when the prelude starts and the house sound is turned up.
-    * Once streaming the title slide + silence, switch the green light on.  This indicates to Pastor that the stream is up.
+    * Switch the green light on.  This indicates to Pastor that the stream is up.
 
-6. About 5 minutes before Bible Study begins, the organist/pianist will start playing a prelude.  At this point:
-    * Advance to the organ prelude slide.  The soundboard operator will un-mute the sound.
+5. Once pastor has started the slide presentation on the tablet, go Live in YouTube Studio.
+
+    * Dynamic Controls > select the PIP + Lectern layout
     * Turn the red light on which indicates that live audio + video are being streamed.
-
-7. When the prelude finishes, click the BCLASS option in the PIP controls area, then use the Auto transition to take.  This will put the tablet + pastor + layout on air.
 
 ## During Bible Study
 
