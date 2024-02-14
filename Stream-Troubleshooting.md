@@ -64,9 +64,13 @@ Enable Condition 2 so that the actions will execute.
 
 OBS shows no audio signal - the VU meters show no audio is present.
 
-### Solution
+### Solution 1
 
 In OBS, in "Sources", click on "Dante 1/2".  On the "Device" line, it may show something like "device not configured".  Click on "Properties", and select "DVS Receive 1-2 (Dante Virtual Soundcard)".  Check there sound is now coming from the SQ6.  Check that "DVS Receive 1-2 (Dante Virtual Soundcard)" is displayed on the Device line.
+
+### Solution 2
+
+In the Windows search bar, search for "Dante".  From the search results, open "Dante Virtual Soundcard".  Click the `Stop` button at the bottom.  The button will change to read `Start`.  Click `Start`.
 
 ## Uploaded Slides not Appearing in OneDrive
 
