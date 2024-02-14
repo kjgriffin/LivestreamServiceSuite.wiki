@@ -51,7 +51,9 @@ If streaming only the 11:00 service, you may remove anything that appears only f
 
 10. Render again, ensure there are no errors or manual interventions required.
 
-11. Export the slides, and upload them to the livestream slides OneDrive folder.
+11. Publish the slides, and upload them to the livestream slides OneDrive folder.
+
+**Important**: Always publish slides to an empty folder.  If you need to rework any slides and re-publish, delete the folder contents before re-publishing.
 
 ## Bible Study Slides
 
