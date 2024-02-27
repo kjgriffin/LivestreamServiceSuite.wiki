@@ -60,6 +60,8 @@
     * PCin1 = _disconnected_
     * PCin2 = _disconnected_
 
+You can also use the VP440's web interface so that you don't have to move from your chair to access its front panel.  In Chrome on the streaming computer, open a new tab and click the bookmark for the VP-440 (https://192.168.100.39).  Select HDMI1 for pastor's tablet.
+
 2. The new Bible class slide template includes dynamic control layouts which will become available after taking the first slide.
 
 3. In YouTube Studio > Content > Live Upcoming Event, locate the upcoming live event for Bible Study.  Click the "View Live in Control Room" icon which looks like this: `((o))`
@@ -110,7 +112,7 @@
 
 Option A): If the order of service includes distribution hymns, show the hymn lyrics and use the organ camera as the PIP fill source.  Refer to the Slider Creator Commands page for instructions on changing the fill source from BACK to ORGAN when creating the presentation.
 
-On days where the distribution hymns are played on the grand piano, we want to avoid the frame catching communicants returning to their seats.  There is a new camera installed above the grand piano which will show only the piano, and not catch anyone walking down the aisle.  This camera feeds through the same HDMI network we use to route pastor's tablet during Bible study.  Therefore: set the Presentation Switcher/Scaler VP-440 to `HDMI4` and in Integrated Presenter, change the PIP fill source from ORGAN to PROJECTOR during the distribution hymns.
+On days where the distribution hymns are played on the grand piano, we want to avoid the frame catching communicants returning to their seats.  There is a new camera installed above the grand piano which will show only the piano, and not catch anyone walking down the aisle.  This camera feeds through the same HDMI network we use to route pastor's tablet during Bible study.  Therefore: set the Presentation Switcher/Scaler VP-440 to `HDMI4` and in Integrated Presenter, change the PIP fill source from ORGAN to PROJECTOR during the distribution hymns.  Reminder: you can switch the VP-440 via its web interface for convenience.
 
 **or**
 
