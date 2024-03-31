@@ -130,7 +130,7 @@ Option B): End the service after announcements and before communion begins:
 
 2. The video recordings for Bible Study and Worship are located in the Videos folder. Copy the video files to `OneDrive\Holy Cross Lutheran Church\Livestream Recordings`
 
-3. Close Integrated Presenter, OBS, and Chrome, and lock the streaming computer.
+3. Close Integrated Presenter, OBS, and Chrome. Lock the streaming computer (ctrl + alt + del => Lock) but do not log out or shut down.
 
 4. Initiate sequenced power down of the A/V equipment using the switch in the balcony.  Switch off the camera controller joystick unit.
 
