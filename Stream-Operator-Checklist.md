@@ -146,4 +146,4 @@ Option B): End the service after announcements and before communion begins:
 
 ## Streaming Computer Maintenance
 
-* If the C: drive is close to full, move older video files from the Videos folder to D:\Archive.
+* If you get a disk space error when trying to copy the day's recordings from `Videos` to `livestream-recordings`, go into the `livestream-recordings` folder and into the `Completed - videos uploaded to YouTube` folder.  Select a set of videos, right click and select `Free up space`.  This will keep the videos on One Drive in the cloud, but remove them from local storage on C:.
