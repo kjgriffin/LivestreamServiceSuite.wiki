@@ -71,6 +71,38 @@ If streaming only the 11:00 service, you may remove anything that appears only f
 
 6. Render the slides, and if there are no issues, Publish.  Upload the slides to the livestream slides OneDrive folder.
 
+## Troubleshooting
+
+### Issue: Failed to generate project.  Something went wrong after the project was compiled.
+
+Stack trace shows `Xenon.LayoutEngine.L2.ComplexTextLayoutEngine.GenerateSlides()` makes a Linq call to calculate an average, and that errors due to the sequence having no elements.
+
+### Solution
+
+Slide creator did not parse a multi-part scripture reading properly.  Check the readings for something like this:
+
+```
+    ctext={
+      <block>
+      </block>
+    }
+```
+
+Delete everything between the curly braces.  Leave the cursor between the braces.  Then, open the Tools menu > Generate Arbitrary Reading (Complex).
+
+Break the reading into parts. For example, if the original reading that caused the problem was `Hebrews 4:14–16; 5:7–9`
+
+Enter: `Hebrews 4:14–16`
+When prompted for a translation, enter `NIV`.
+
+This will insert the complex reading block for the first part.  Repeat for the second part `Hebrews 5:7–9`.
+
+### Issue: Error Rendering Slide - OpenQA.Selenium.WebDriverException: Disconnected: Not connected to DevTools
+
+### Solution
+
+This has been observed after a failed compilation such as one caused by the scripture parsing issue described above.  Restarting slide creator has worked to make the error go away.
+
 # Slide Creator Command Reference
 
 [Download as PDF](https://github.com/kjgriffin/LivestreamServiceSuite/blob/master/Documentation/SlideCreator/Commands.pdf)
