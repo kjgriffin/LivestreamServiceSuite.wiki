@@ -7,6 +7,7 @@ A guide to identifying and resolving issues encountered while streaming.
 3. [PIP Hymn setup actions do not execute](#PIP-Hymn-setup-actions-do-not-execute)
 4. [No Audio Coming into OBS](#No-Audio-Coming-into-OBS)
 5. [Uploaded Slides not Appearing in OneDrive](#Uploaded-Slides-Not-Appearing-In-OneDrive)
+6. [Parlor video feed cuts out and screens display black](#Parlor-video-feed-cuts-out-and-screens-display-black)
 
 ## Metallic Buzzing Distorting Stream Audio
 
@@ -86,3 +87,18 @@ The cause is not yet known, but the computer can get signed out of OneDrive, mea
 2. Right click the icon and when prompted, sign in using the provided credentials.
 3. OneDrive will begin syncing immediately, and your slides should be available within a minute or two.
 
+## Parlor video feed cuts out and screens display black
+
+### Issue
+
+After launching OBS and Integrated Presenter, the feed to the parlor TVs cuts out and the screens go black.
+
+### Solution:
+
+We suspect that devices get confused when exchanging EDID (Extended Display Identification Data).  To solve this:
+
+1. Go to the equipment rack containing the switcher.
+2. On the shelf below the switcher, locate the HDMI distribution unit (see attached photo).
+3. Reset the distribution unit by pressing its RESET button.
+
+![HDMI-distribution-unit](https://github.com/user-attachments/assets/e0d56f89-74a4-45fa-8b66-c2aa17ad1e2a)
