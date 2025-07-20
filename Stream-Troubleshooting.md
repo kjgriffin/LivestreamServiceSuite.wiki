@@ -108,7 +108,7 @@ We suspect that devices get confused when exchanging EDID (Extended Display Iden
 
 ### Issue
 
-You've opened Integration Presenter, connected to switcher, loaded your slide show, and Integrated Presenter has sat idle for 20+ minutes before worship service.  You take the slide for prelude where commands are issued to position the cameras.  Integrated Presenter crashes due to a missing DLL - `System.IO.FileNotFoundException`.
+You've opened Integrated Presenter, connected to switcher, loaded your slide show, and Integrated Presenter has sat idle for 20+ minutes before worship service.  You take the slide for prelude, where the first commands are issued to position the cameras.  Integrated Presenter crashes due to a missing DLL - `System.IO.FileNotFoundException`.
 
 What has happened is that Windows defaults to default to extracting native DLLs to "%TEMP%/.net", where we're then at the mercy of whenever Windows decides to run a cleanup.  The DLL has been removed by Windows and isn't present when Presenter calls on it, resulting in the exception and crash.  More information on this - [Microsoft site](https://learn.microsoft.com/en-us/dotnet/core/deploying/single-file/overview?tabs=cli)
 
