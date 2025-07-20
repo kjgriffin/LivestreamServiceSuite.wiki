@@ -104,7 +104,7 @@ We suspect that devices get confused when exchanging EDID (Extended Display Iden
 
 ![HDMI-distribution-unit](https://github.com/user-attachments/assets/e0d56f89-74a4-45fa-8b66-c2aa17ad1e2a)
 
-## Integrated Presenter Crash on first camera control command
+## Integrated Presenter crash on first camera control command
 
 ### Issue
 
