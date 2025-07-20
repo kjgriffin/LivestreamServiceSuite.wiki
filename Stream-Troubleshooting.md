@@ -8,7 +8,7 @@ A guide to identifying and resolving issues encountered while streaming.
 4. [No Audio Coming into OBS](#No-Audio-Coming-into-OBS)
 5. [Uploaded Slides not Appearing in OneDrive](#Uploaded-Slides-Not-Appearing-In-OneDrive)
 6. [Parlor video feed cuts out and screens display black](#Parlor-video-feed-cuts-out-and-screens-display-black)
-7. [Integrated Presenter Crash on first camera control command](Integrated-presenter-crash-on-first-camera-control-command)
+7. [Integrated Presenter crash on first camera control command](Integrated-presenter-crash-on-first-camera-control-command)
 
 ## Metallic Buzzing Distorting Stream Audio
 
