@@ -8,6 +8,7 @@ A guide to identifying and resolving issues encountered while streaming.
 4. [No Audio Coming into OBS](#No-Audio-Coming-into-OBS)
 5. [Uploaded Slides not Appearing in OneDrive](#Uploaded-Slides-Not-Appearing-In-OneDrive)
 6. [Parlor video feed cuts out and screens display black](#Parlor-video-feed-cuts-out-and-screens-display-black)
+7. [Integrated Presenter Crash on first camera control command](Integrated-presenter-crash-on-first-camera-control-command)
 
 ## Metallic Buzzing Distorting Stream Audio
 
@@ -102,3 +103,15 @@ We suspect that devices get confused when exchanging EDID (Extended Display Iden
 3. Reset the distribution unit by pressing its RESET button.
 
 ![HDMI-distribution-unit](https://github.com/user-attachments/assets/e0d56f89-74a4-45fa-8b66-c2aa17ad1e2a)
+
+## Integrated Presenter Crash on first camera control command
+
+### Issue
+
+You've opened Integration Presenter, connected to switcher, loaded your slide show, and Integrated Presenter has sat idle for 20+ minutes before worship service.  You take the slide for prelude where commands are issued to position the cameras.  Integrated Presenter crashes due to a missing DLL - `System.IO.FileNotFoundException`.
+
+What has happened is that Windows defaults to default to extracting native DLLs to "%TEMP%/.net", where we're then at the mercy of whenever Windows decides to run a cleanup.  The DLL has been removed by Windows and isn't present when Presenter calls on it, resulting in the exception and crash.  More information on this - [Microsoft site](https://learn.microsoft.com/en-us/dotnet/core/deploying/single-file/overview?tabs=cli)
+
+### Solution
+
+Create an environment variable called: `DOTNET_BUNDLE_EXTRACT_BASE_DIR` and provide a suitable path to a folder you have created, for example `C:\\.net`.  Next time Integrated Presenter is launched, it will extract to this directly which won't get automatically cleaned up.
