@@ -114,4 +114,4 @@ What has happened is that Windows defaults to default to extracting native DLLs 
 
 ### Solution
 
-Create an environment variable called: `DOTNET_BUNDLE_EXTRACT_BASE_DIR` and provide a suitable path to a folder you have created, for example `C:\\.net`.  Next time Integrated Presenter is launched, it will extract to this directly which won't get automatically cleaned up.
+Create an environment variable called: `DOTNET_BUNDLE_EXTRACT_BASE_DIR` and provide a suitable path to a folder you have created, for example `C:\\.net`.  Next time Integrated Presenter is launched, it will extract to this directory which isn't subject to Windows automatic cleanup.
